@@ -49,3 +49,4 @@ MobileDefender is a lightweight security scanner engineered for Android terminal
 * **IDE**: CodeAssist (On-device Android IDE)
 * **Language**: Kotlin
 * **Min SDK**: Android 9.0 (API 28) or higher
+* 用于测试
